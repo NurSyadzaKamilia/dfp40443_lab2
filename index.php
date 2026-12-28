@@ -11,7 +11,7 @@ $workshops = getWorkshops();
     <meta charset="UTF-8"> 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
     <title><?= APP_NAME ?></title> 
-    <link rel="stylesheet"           href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"> 
 </head> 
 <body> 
     <main class="container py-4"> 
@@ -19,7 +19,10 @@ $workshops = getWorkshops();
         <div class="table-responsive"> 
             <table class="table table-bordered"> 
                 <thead> 
-                    <tr><th>Kod</th><th>Nama Bengkel</th><th>Jam</th><th>Yuran</th></tr> 
+                    <tr><th>Kod</th>
+                    <th>Nama Bengkel</th>
+                    <th>Jam</th>
+                    <th>Yuran</th></tr> 
                 </thead> 
                 <tbody> 
                     <?php foreach ($workshops as $w): ?> 
@@ -32,6 +35,7 @@ $workshops = getWorkshops();
                     <?php endforeach; ?> 
                 </tbody> 
             </table> 
+                <p><strong>Jumlah Yuran: <?php echo formatRinggit(totalFee($workshops)); ?></strong></p>
         </div> 
     </main> 
 </body> 
