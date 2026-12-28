@@ -15,12 +15,12 @@ $pelajar = ['nama' => 'Aisyah', 'aktif' => true];  // bersekutu | associative
 } 
  
 // Mengikut rujukan : pemboleh ubah asal berubah | By reference: the original changes 
- function naikkan(int &$n, int $bonus = 5): void 
+ function naikkan(int $n, int $bonus = 5): void 
 { 
     $n += $bonus; 
 } 
  
 $a = 70; 
 echo 'tambah(): ' . tambah($a) . ", a = $a<br>";// 75, a = 70 
-naikkan($a); echo "naikkan(): a = $a<br>";// a = 75 
+naikkan($a); echo "naikkan(): a = $a<br>";
 
